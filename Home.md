@@ -75,6 +75,9 @@ The accuracy is higher, and the loss is lower when using two stack LSTM compared
 4.1.2	Full Source Code
 
 
+https://github.com/plfoley10/ICP-4-21-2018/blob/master/Source%20Code/rnn_words.py
+
+
 5.0	Deployment
 
 
